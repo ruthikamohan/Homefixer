@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnLink - Complaint Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- Left Content -->
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Tired of <span class="highlight">untracked maintenance issues?</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Stop lost complaints in WhatsApp chats. Get a centralized platform for managing apartment maintenance, tracking complaints, and resolving issues faster.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="handleRaiseComplaint()">
+                        <span class="btn-icon">⚠️</span>
+                        <span>Raise Complaint</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="handleTrackIssue()">
+                        <span class="btn-icon">🏢</span>
+                        <span>Track Issue</span>
+                    </button>
+                </div>
+
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">Complaints Tracked</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Resolution Rate</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Visual -->
+            <div class="hero-visual">
+                <div class="visual-container">
+                    <!-- Apartment Building -->
+                    <div class="building">
+                        <div class="building-window"></div>
+                        <div class="building-window"></div>
+                        <div class="building-window"></div>
+                        <div class="building-window"></div>
+                    </div>
+
+                    <!-- Floating Icons -->
+                    <div class="floating-icon icon-1">
+                        <div class="icon-bg">🔧</div>
+                        <span class="icon-label">Plumbing</span>
+                    </div>
+
+                    <div class="floating-icon icon-2">
+                        <div class="icon-bg">⚡</div>
+                        <span class="icon-label">Electrical</span>
+                    </div>
+
+                    <div class="floating-icon icon-3">
+                        <div class="icon-bg">🔒</div>
+                        <span class="icon-label">Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
